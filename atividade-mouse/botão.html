@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="ola">Passe o mouse aqui</button>
+
+
+
+
+    <script>
+        const ola = document.getElementById("ola");
+
+        ola.addEventListener("mouseover", function() {
+            ola.style.backgroundColor = "lightgreen"
+            ola.innerText = "Olá";
+        });
+
+        ola.addEventListener("mouseout", function() {
+            ola.style.backgroundColor = "lightblue";
+            ola.innerText = "Tchau";
+        });
+    </script>
+    
+</body>
+</html>
